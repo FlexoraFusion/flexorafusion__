@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexora Fusion | Premium T‑Shirts</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f5f5f5; color: #222; }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { letter-spacing: 2px; }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: linear-gradient(to right, #000, #333);
+      color: #fff;
+      padding: 80px 40px;
+      text-align: center;
+    }
+    .hero h2 { font-size: 42px; margin-bottom: 15px; }
+    .hero p { font-size: 18px; margin-bottom: 30px; }
+    .hero button {
+      padding: 14px 28px;
+      font-size: 16px;
+      border: none;
+      background: #ff9800;
+      color: #000;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    .section { padding: 60px 40px; }
+    .section h3 { text-align: center; margin-bottom: 40px; font-size: 32px; }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 6px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+    .card h4 { margin-bottom: 10px; }
+    .card p { font-size: 14px; margin-bottom: 10px; }
+    .price { font-size: 18px; font-weight: bold; margin-bottom: 15px; }
+    .card button {
+      padding: 10px 20px;
+      background: #000;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    .about {
+      background: #fff;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.6;
+    }
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer p { font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FLEXORA FUSION</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Wear the Power of Style</h2>
+    <p>Premium quality T‑shirts designed for comfort, confidence, and fusion style.</p>
+    <button>Shop Now</button>
+  </section>
+  <section class="section" id="products">
+    <h3>Our T‑Shirts</h3>
+    <div class="products">
+      <div class="card">
+  <img src="tshirt.jpeg" alt="Flexora Fusion Cream T-Shirt" style="width:100%; max-width:350px;">
+  <h4>Flexora Fusion Cream Tee</h4>
+  <p>Premium cream color T-shirt with modern print. Soft fabric, relaxed fit.</p>
+  <div class="price">₹499</div>
+  <button>Add to Cart</button>
+</div>
+    </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <h3>About Flexora Fusion</h3>
+    <p>
+      Flexora Fusion is a modern clothing brand focused on stylish, durable, and affordable T‑shirts.
+      Our mission is to blend comfort with trend‑driven designs that match your everyday lifestyle.
+    </p>
+  </section>
+
+  <section class="section" id="contact">
+    <h3>Contact Us</h3>
+    <div class="about">
+      <p>Email: support@flexorafusion@gmail.com</p>
+      <p>Instagram: @flexorafusion_</p>
+      <p>WhatsApp: +91‑8733882916</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Flexora Fusion. All Rights Reserved.</p>
+  </footer>
+
+<script>
+  function addToCart() {
+    alert('✅ Flexora Fusion T-Shirt added to cart!');
+  }
+</script>
+<script>
+function addToCart() {
+  // get cart from browser
+  let cart = localStorage.getItem("cart");
+
+  // if cart empty, make new
+  if (cart === null) {
+    cart = 0;
+  }
+
+  // increase cart count
+  cart = parseInt(cart) + 1;
+
+  // save back to browser
+  localStorage.setItem("cart", cart);
+
+  alert("Item added to cart 🛒");
+}
+</script>
+</body>
+</html>
+
